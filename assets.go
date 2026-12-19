@@ -5,7 +5,7 @@ import (
 	"net/http"
 )
 
-// Handle the assets using a file system
+// Assets sets the file system used to serve static assets.
 func (s *Site) Assets(files fs.FS) {
 	s.assets = files
 
