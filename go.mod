@@ -1,3 +1,3 @@
-module github.com/ijvadeli/mini
+module github.com/ijvadeli/hoglet
 
 go 1.27.5

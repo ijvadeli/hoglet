@@ -1,6 +1,7 @@
-package mini
+package hoglet
 
 import (
+	"fmt"
 	"html/template"
 	"io/fs"
 	"net/http"
@@ -13,14 +14,18 @@ type Site struct {
 	templates *template.Template
 }
 
-// Create new mux server
+// New creates a new Site with an initialized HTTP mux.
+//
+// Recommended to store returned Site in a variable to register routes and configure the server.
 func New() *Site {
+	fmt.Println("Thanks for using Hoglet!")
+	fmt.Println("HTTP Organizer for Go Layouts, Endpoints & Templates")
 	return &Site{
 		mux: http.NewServeMux(),
 	}
 }
 
-// ResponseWriter and Request to mux server
+// ResponseWriter and Request to serve http inputs
 func (s *Site) ServeHTTP(
 	w http.ResponseWriter,
 	r *http.Request,

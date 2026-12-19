@@ -1,18 +1,20 @@
-package mini
+package hoglet
 
 import (
 	"html/template"
 	"net/http"
 )
 
-// Parse layout files from templates
+// Layout sets the global layout template for your Site.
+//
+// Usage: Site.Layout("path/file")
 func (s *Site) Layout(layout string) {
 	s.templates = template.Must(
 		template.ParseFiles(layout),
 	)
 }
 
-// Function to handle site rendering using layout
+// Render renders the Site using page and data
 func (s *Site) Render(
 	w http.ResponseWriter,
 	page string,
