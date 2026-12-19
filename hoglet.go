@@ -1,6 +1,7 @@
-package mini
+package hoglet
 
 import (
+	"fmt"
 	"html/template"
 	"io/fs"
 	"net/http"
@@ -17,6 +18,8 @@ type Site struct {
 //
 // Recommended to store returned Site in a variable to register routes and configure the server.
 func New() *Site {
+	fmt.Println("Thanks for using Hoglet!")
+	fmt.Println("HTTP Organizer for Go Layouts, Endpoints & Templates")
 	return &Site{
 		mux: http.NewServeMux(),
 	}

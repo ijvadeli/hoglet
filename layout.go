@@ -1,4 +1,4 @@
-package mini
+package hoglet
 
 import (
 	"html/template"
